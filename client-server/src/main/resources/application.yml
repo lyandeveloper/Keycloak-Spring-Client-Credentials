@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: client-server
+  security:
+    oauth2:
+      client:
+        registration:
+          client-service:
+            client-id: client-service
+            client-secret: your-client-secret
+            authorization-grant-type: client_credentials
+            provider: keycloak
+        provider:
+          keycloak:
+            token-uri: http://localhost:8080/realms/keycloakclientcredentials/protocol/openid-connect/token
+
+server:
+  port: 3334
